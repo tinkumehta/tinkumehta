@@ -10,7 +10,7 @@
  
 - (Linkedln)[https://www.linkedin.com/in/tinku-kumar-59a7b9251/]
   
-- (Instagram)[https://www.instagram.com/___tinkukumar/]
+- (Instagram)[https://www.instagram.com/travelwith_tinku/]
   
 - ⚡ Fun fact:
 - *Books Read*
